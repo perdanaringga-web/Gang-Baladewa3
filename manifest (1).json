@@ -1,0 +1,27 @@
+{
+  "name": "Admin Gang Baladewa 3",
+  "short_name": "Baladewa 3",
+  "start_url": "https://perdanaringga-web.github.io/Gang-Baladewa3/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1565c0",
+  "theme_color": "#1565c0",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "social"
+  ],
+  "orientation": "portrait"
+}
